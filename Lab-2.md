@@ -14,6 +14,7 @@ Screenshots are shown below and code is commented with explanations.
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%202/Screenshots/results.PNG)
 
 Video Link:
+https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%202/Screenshots/2021-01-29%2023-38-23.mkv
 
 Conclusion:
 I learned about the map() function. Otherwise, I had used dictionaries, loops, reading from/writing to a file, etc. in prior courses such as Mechatronic System Design. Due to my prior experience with Python, I did not face many challenges.
