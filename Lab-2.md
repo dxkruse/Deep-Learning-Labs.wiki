@@ -8,9 +8,10 @@ To work with loops, functions, and different data types.
 
 Design/Implementation:
 Screenshots are shown below and code is commented with explanations.
-![](Lab 2/Screenshots/prob1.PNG)
-![](Lab 2/Screenshots/prob2.PNG)
-![](Lab 2/Screenshots/prob3.PNG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%202/Screenshots/prob1.PNG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%202/Screenshots/prob2.PNG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%202/Screenshots/prob3.PNG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%202/Screenshots/results.PNG)
 
 Video Link:
 
