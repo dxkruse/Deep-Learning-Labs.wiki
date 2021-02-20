@@ -1,11 +1,12 @@
-Description:
+# **Description:**
 
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%205/Screenshots/Description.JPG)
 
 Objective:
 To review Linear and Multiple Regression Techniques
 
-Implementation/Design:
+**Implementation/Design:**
+
 
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%205/Screenshots/Prob1.JPG)
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%205/Screenshots/Prob23.JPG)
@@ -16,3 +17,4 @@ Implementation/Design:
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%205/Screenshots/Figure%202021-02-19%20212848%20(4).png)
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%205/Screenshots/Figure%202021-02-19%20212848%20(5).png)
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%205/Screenshots/results.JPG)
+
