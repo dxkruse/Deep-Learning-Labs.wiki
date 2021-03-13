@@ -3,10 +3,12 @@ Description:
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/description.JPG)
 
 Design/Implementation:
-![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Problems.JPG
-![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob1_results.JPG
-![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob2_results.JPG
-![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob3_results.JPG
+
+
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Problems.JPG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob1_results.JPG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob2_results.JPG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob3_results.JPG)
 
 Video Link:
 
