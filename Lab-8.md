@@ -6,8 +6,17 @@ Design/Implementation:
 
 
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Problems.JPG)
+
+Problem 1 Results after adding Dense Layers:
+
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob1_results.JPG)
+
+Problem 2 Results using the breastcancer.csv data:
+
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob2_results.JPG)
+
+Problem 3 Results using Normalized data:
+
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%208/Screenshots/Prob3_results.JPG)
 
 Video Link:
