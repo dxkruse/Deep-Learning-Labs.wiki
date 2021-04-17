@@ -18,8 +18,8 @@
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2011/Screenshots/predictions.PNG)
 
 ## Accuracy and Loss Plots
-![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2011/Screenshots/accuracy.PNG)
-![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2011/Screenshots/loss.PNG)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2011/Screenshots/accuracy.png)
+![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2011/Screenshots/loss.png)
 
 # Video Link:
 https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2011/Screenshots/ICP11.mp4
