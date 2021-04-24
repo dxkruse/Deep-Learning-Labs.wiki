@@ -18,4 +18,4 @@ https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2012/Screenshots/202
 
 Conclusion:
 In this lab I learned about ANNs and Recurrent Neural Networks, and used them to perform sentiment analysis on tweets about the presidential election.
-Due to the fact that GridSearchCV took 30 minutes to run by itself and the fact that I cannot spend all day Friday working on one assignment, I was not able to finish part 3. I believe the time frame for these assignments is unreasonable, to say the least. 
+Due to the fact that GridSearchCV took 30 minutes to run by itself and the fact that I cannot spend all day Friday working on one assignment, I was not able to finish part 3. I believe having these assignments due the same day as the lecture is unreasonable to say the least. 
