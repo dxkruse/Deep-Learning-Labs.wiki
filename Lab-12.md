@@ -7,4 +7,5 @@
 Video Link:
 
 Conclusion:
-fuck this shit
+In this lab I learned about ANNs and Recurrent Neural Networks, and used them to perform sentiment analysis on tweets about the presidential election.
+The GridSearchCV took 30 minutes to run, so I did not have time to complete problem 3.
