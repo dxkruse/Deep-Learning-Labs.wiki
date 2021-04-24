@@ -9,6 +9,7 @@ Results from Problem 1, using "the movie was awful" as my test string. It was cl
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2012/Screenshots/results1.PNG)
 
 Results from running GridSearchCV to optimize number of epochs and batch size. The optimal setup was determined to be a batch size of 40 and 2 epochs.
+
 ![](https://github.com/dxkruse/Deep-Learning-Labs/blob/main/Lab%2012/Screenshots/results2.PNG)
 
 
